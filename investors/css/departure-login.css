@@ -34,3 +34,24 @@
 .codes input:focus { outline: 0; background: #fff; border-color: #987347; box-shadow: 0 0 0 2px #98734744; }
 .login .otp input { border-radius: 0; border: 1px solid #232b1f; background: rgba(255,255,255,.55); font-family: var(--dh); font-weight: 700; }
 @media (max-width: 860px) { .login { grid-template-columns: 1fr; } .login-l { padding: 36px 22px 10px; min-height: 0; } .login-l p, .login-l .fine { display: none; } .login-r { padding: 16px 16px 40px; } .login-box { padding: 30px 22px; } .login-box::before, .login-box::after { display: none; } }
+
+/* sign-in card: same readable colours on the investor page and the admin page */
+.login .login-box h1, .login .login-box h2, .login .login-box h3 { color: #232b1f; }
+.login .login-box p, .login .login-box p[style] { color: #4d5046 !important; }
+.login .login-box a, .login .login-box p[style] a { color: #475d40; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.login .login-box a:hover { color: #232b1f; }
+.login .login-box .inp, .dep-adm .login .login-box .inp { background: transparent; color: #232b1f; border: 0; border-bottom: 1px solid #232b1f; border-radius: 0; }
+.login .login-box .inp::placeholder { color: #8a8878; }
+.login .login-box .field > label { color: #4d5046; }
+.login .login-box .btn { background: #232b1f; color: #f6f2e9; border-color: #232b1f; min-height: 48px; }
+.login .login-box .btn:hover { background: #475d40; border-color: #475d40; }
+.login-box .banner, .login-box .dev-note { border-radius: 4px; }
+.login-l, .login-r { align-self: stretch; }
+.login-r { display: flex; align-items: center; justify-content: center; }
+.login-box { width: 100%; }
+@media (max-width: 860px) {
+  .login { grid-template-columns: 1fr; }
+  .login-l { padding: 40px 24px 16px; gap: 24px; }
+  .login-r { padding: 16px 24px 40px; }
+}
+.login .login-box h2 { margin-bottom: 14px; }
