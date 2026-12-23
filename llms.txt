@@ -1,5 +1,0 @@
-# Tolpods
-> Luxury private pods in US airports: relax, recharge and reclaim your layover. Not open yet; join the waitlist.
-
-- [Home](https://tolpods.com/): what a Tolpods pod includes, how booking will work, first airports (Phoenix PHX, Las Vegas LAS)
-- [3D explorer](https://tolpods.com/explorer.html): walk around and inside the pod
