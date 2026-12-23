@@ -1,5 +1,0 @@
-# Cloudflare Pages redirects. Add a line for any URL you rename (301).
-/index.html  /  301
-/privacy     /privacy.html  301
-/terms       /terms.html    301
-/cookies     /cookies.html  301
