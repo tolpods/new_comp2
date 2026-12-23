@@ -1,0 +1,49 @@
+/* Explorer: side panel, title bar and captions only. The 3D scene is not touched.
+   Same look as the home page: Plus Jakarta Sans for labels and buttons, DM Sans for text. */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("../fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+body.explorer { --dh: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif; --dock-w: 320px; }
+
+/* top bar */
+.topbar { padding-inline: 1rem; gap: .75rem; }
+.topbar .back, .dock-toggle { font: 600 .85rem var(--dh); min-height: 44px; padding: 0 1rem; border-radius: 999px; background: rgba(250,247,240,.94); border: 1px solid var(--rule); color: var(--ink); display: inline-flex; align-items: center; }
+.topbar .title { font: 800 1.15rem var(--dh); letter-spacing: -.02em; text-transform: lowercase; color: var(--ink); }
+.topbar .reserve { display: none; }
+.dock-toggle { margin-left: auto; }
+
+/* side panel */
+.dock { background: var(--bg); border-right: 1px solid var(--rule); padding: 0 1rem calc(1rem + env(safe-area-inset-bottom)); top: 3.6rem; }
+.tabs { background: var(--bg); padding: 1rem 0 .75rem; gap: .35rem; }
+.tabs button { font: 600 .72rem var(--dh); letter-spacing: .02em; min-height: 56px; border-radius: 8px; color: var(--muted); }
+.tabs button.on { background: var(--ink); color: var(--paper); box-shadow: none; }
+.tabs button:hover { background: var(--bg-soft); }
+.tabs button.on:hover { background: var(--ink); }
+.dcard { background: var(--bg-soft); border: 1px solid var(--rule); border-radius: 8px; padding: 1rem; margin-top: .75rem; }
+.dcard h4 { font: 700 .68rem var(--dh); letter-spacing: .14em; text-transform: uppercase; color: var(--accent-dark); margin: 0 0 .75rem; }
+.dcard .sub { font: 400 .8rem/1.5 var(--sans); color: var(--muted); margin: .75rem 0 0; }
+.seg { border-radius: 8px; background: var(--bg); border: 1px solid var(--rule); padding: 3px; }
+.seg button { font: 600 .72rem var(--dh); border-radius: 6px; min-height: 52px; color: var(--muted); }
+.seg button.on { background: var(--ink); color: var(--paper); box-shadow: none; }
+.tiles { gap: .5rem; }
+.tiles button { font: 600 .76rem var(--dh); min-height: 60px; border-radius: 8px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); }
+.tiles button:hover { border-color: var(--ink); transform: none; }
+.tiles button.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.tour { border-radius: 8px; border: 1px solid var(--rule); background: var(--paper); min-height: 56px; padding: .75rem; margin-top: .5rem; }
+.tour:hover { border-color: var(--ink); }
+.tour .nm { font: 700 .88rem/1.25 var(--dh); }
+.tour small { font: 400 .74rem/1.4 var(--sans); color: var(--muted); margin-top: .25rem; }
+.tour b { font: 700 .62rem var(--dh); letter-spacing: .1em; color: var(--accent-dark); }
+.rowbtn { font: 500 .88rem var(--sans); min-height: 44px; border-radius: 8px; padding: .5rem .65rem; margin-top: .25rem; }
+.rowbtn:hover { background: var(--bg); }
+.rowbtn .st { font: 600 .7rem var(--dh); }
+.rowbtn.on .st, .rowbtn.tog.on .sw { background: var(--green-dark); border-color: var(--green-dark); color: var(--paper); }
+.rowbtn.on .ic { color: var(--green-dark); }
+.dock button:focus-visible, .tabs button:focus-visible, .topbar a:focus-visible, .caption button:focus-visible { outline: 2px solid var(--accent-dark); outline-offset: 2px; }
+
+/* hint, toast and tour caption */
+.hint, .toast { font: 600 .78rem var(--dh); letter-spacing: 0; background: rgba(35,43,31,.88); color: var(--paper); border: 0; border-radius: 999px; padding: .55rem 1rem; }
+.caption { border-radius: 8px; background: rgba(250,247,240,.97); padding: 1.1rem 1.25rem; box-shadow: 0 18px 40px -24px rgba(35,43,31,.45); }
+.caption h3 { font: 800 1.35rem/1.15 var(--dh); font-style: normal; letter-spacing: -.02em; color: var(--ink); margin: 0 0 .35rem; }
+.caption p { font: 400 .95rem/1.55 var(--sans); color: var(--muted); margin: 0 0 .85rem; }
+.caption button { font: 600 .8rem var(--dh); min-height: 44px; border-radius: 999px; padding: 0 1.1rem; border: 1px solid var(--rule); background: var(--paper); }
+.caption button:hover { border-color: var(--ink); }
+.caption button.primary, .caption button.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
