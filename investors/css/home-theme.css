@@ -1,0 +1,143 @@
+/* Investor portal in the home page's look: dark green page, Plus Jakarta Sans, DM Sans text,
+   square-ish corners, gold actions. Cards and documents stay cream paper so forms and legal text read easily.
+   Highlighted (accent) words keep their own colours. */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("../../fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+:root { --dh: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif; --r: 4px; }
+
+/* accent words: upright, same font as the headings (was italic serif) */
+.serif { font-family: var(--dh); font-style: normal; font-weight: 800; letter-spacing: inherit; }
+
+.pt:not(.pres-on) { background: radial-gradient(70% 50% at 60% 0%, #33402e, transparent 70%) #232b1f; color: #f6f2e9; }
+.pt:not(.pres-on) h1, .pt:not(.pres-on) h2, .pt:not(.pres-on) h3, .pt:not(.pres-on) h4 { font-family: var(--dh); font-weight: 800; letter-spacing: -.025em; color: #f6f2e9; }
+.pt:not(.pres-on) p { color: #b9c3ac; }
+.pt:not(.pres-on) a { color: #d8b98a; }
+.pt:not(.pres-on) .eyebrow { font: 700 11px var(--dh); letter-spacing: .16em; color: #d8b98a; }
+.pt:not(.pres-on) :focus-visible { outline: 2px solid #d8b98a; }
+
+/* top bar */
+.pt:not(.pres-on) .top { background: rgba(35,43,31,.92); border-bottom: 1px solid #3a4535; }
+.pt:not(.pres-on) .brand { color: #f6f2e9; font-family: var(--dh); font-weight: 800; }
+.pt:not(.pres-on) .brand small { font: 700 10px var(--dh); letter-spacing: .16em; color: #d8b98a; }
+.pt:not(.pres-on) .who, .pt:not(.pres-on) .who b { color: #b9c3ac; }
+.pt:not(.pres-on) .stp { font: 600 13px var(--dh); color: #b9c3ac; border-radius: 2px; }
+.pt:not(.pres-on) .stp i { font: 700 11px var(--dh); background: #3a4535; color: #f6f2e9; }
+.pt:not(.pres-on) .stp.on { background: #f6f2e9; border-color: #f6f2e9; color: #232b1f; }
+.pt:not(.pres-on) .stp.on i { background: #232b1f; color: #f6f2e9; }
+.pt:not(.pres-on) .stp.done i { background: #5f7a56; color: #fff; }
+
+/* buttons: gold on the dark page, ink on cream cards */
+.pt:not(.pres-on) .btn { font: 700 .78rem var(--dh); letter-spacing: .1em; text-transform: uppercase; border-radius: 2px; min-height: 48px; background: #d8b98a; border-color: #d8b98a; color: #232b1f; }
+.pt:not(.pres-on) .btn:hover { background: #e6cba0; border-color: #e6cba0; }
+.pt:not(.pres-on) .btn.ghost { background: transparent; color: #f6f2e9; border-color: #5b6a55; }
+.pt:not(.pres-on) .btn.ghost:hover { background: #2c3627; border-color: #f6f2e9; }
+.pt:not(.pres-on) .btn.sm { min-height: 36px; }
+.pt:not(.pres-on) .card .btn:not(.ghost), .pt:not(.pres-on) .modal .btn:not(.ghost), .pt:not(.pres-on) .login-box .btn { background: #232b1f; border-color: #232b1f; color: #f6f2e9; }
+.pt:not(.pres-on) .card .btn:not(.ghost):hover, .pt:not(.pres-on) .modal .btn:not(.ghost):hover, .pt:not(.pres-on) .login-box .btn:hover { background: #475d40; border-color: #475d40; }
+.pt:not(.pres-on) .card .btn.ghost, .pt:not(.pres-on) .modal .btn.ghost { color: #232b1f; border-color: #c9c2b0; }
+.pt:not(.pres-on) .card .btn.ghost:hover, .pt:not(.pres-on) .modal .btn.ghost:hover { background: #ebe6dc; border-color: #232b1f; }
+
+/* cream cards on the dark page */
+.pt:not(.pres-on) .card, .pt:not(.pres-on) .modal { background: #f6f2e9; color: #232b1f; border: 0; border-radius: 4px; box-shadow: 0 30px 60px -36px rgba(0,0,0,.6); }
+.pt:not(.pres-on) .card h1, .pt:not(.pres-on) .card h2, .pt:not(.pres-on) .card h3, .pt:not(.pres-on) .card h4, .pt:not(.pres-on) .modal h2, .pt:not(.pres-on) .modal h3 { color: #232b1f; }
+.pt:not(.pres-on) .card p, .pt:not(.pres-on) .modal p { color: #4d5046; }
+.pt:not(.pres-on) .card a, .pt:not(.pres-on) .modal a, .pt:not(.pres-on) .card .link { color: #475d40; }
+.pt:not(.pres-on) .card .eyebrow { color: #7a5a35; }
+.pt:not(.pres-on) .field > label, .pt:not(.pres-on) .lbl { font: 700 .72rem var(--dh); letter-spacing: .1em; text-transform: uppercase; color: #4d5046; }
+.pt:not(.pres-on) .card .lbl { color: #232b1f; }
+.pt:not(.pres-on) .inp, .pt:not(.pres-on) select.inp, .pt:not(.pres-on) textarea.inp { border-radius: 2px; background: #faf7f0; border: 1px solid #c9c2b0; color: #232b1f; }
+.pt:not(.pres-on) .inp:focus { outline: 2px solid #987347; border-color: #987347; }
+.pt:not(.pres-on) .tile { border-radius: 4px; border-width: 1px; background: #faf7f0; color: #232b1f; }
+.pt:not(.pres-on) .tile:hover, .pt:not(.pres-on) .tile.on { border-color: #232b1f; box-shadow: none; }
+.pt:not(.pres-on) .tile.on { background: #fff; box-shadow: inset 0 0 0 1px #232b1f; }
+.pt:not(.pres-on) .banner { border-radius: 4px; }
+.pt:not(.pres-on) .chip { border-radius: 2px; }
+.pt:not(.pres-on) .seg-row, .pt:not(.pres-on) .seg { border-radius: 2px; }
+.pt:not(.pres-on) .lock { color: #475d40; }
+
+/* documents stay paper */
+.pt:not(.pres-on) .doc { border-radius: 4px; }
+.pt:not(.pres-on) .wrap > p, .pt:not(.pres-on) .wrap .sub { color: #b9c3ac; }
+.pt:not(.pres-on) .wrap .banner p { color: inherit; }
+.pt:not(.pres-on) #toasts .toast { font-family: var(--dh); }
+
+/* admin dashboard pages: same Plus Jakarta headings */
+body.dep-adm { font-family: "DM Sans", system-ui, sans-serif; }
+
+/* fixes after the first look */
+.pt:not(.pres-on) .doc, .pt:not(.pres-on) .doc p, .pt:not(.pres-on) .doc li, .pt:not(.pres-on) .doc td, .pt:not(.pres-on) .doc th, .pt:not(.pres-on) .doc div { color: #232b1f; }
+.pt:not(.pres-on) .doc .legend, .pt:not(.pres-on) .doc h4 { color: #7a5a35; }
+.pt:not(.pres-on) .doc a { color: #475d40; }
+.pt:not(.pres-on) .link { color: #d8b98a; }
+.pt:not(.pres-on) .card .link, .pt:not(.pres-on) .modal .link { color: #475d40; }
+.pt:not(.pres-on) .seg-row { background: #e3dccb; border-radius: 2px; }
+.pt:not(.pres-on) .seg { background: transparent; color: #232b1f; font: 600 13px var(--dh); border-radius: 2px; }
+.pt:not(.pres-on) .seg.on { background: #232b1f; color: #f6f2e9; }
+.pt:not(.pres-on) .top .btn { min-height: 36px; padding: 0 14px; white-space: nowrap; }
+.pt:not(.pres-on) .stp { white-space: nowrap; }
+.pt:not(.pres-on) .banner.good, .pt:not(.pres-on) .banner.warn, .pt:not(.pres-on) .banner.bad { color: #232b1f; }
+.pt:not(.pres-on) .banner.good p, .pt:not(.pres-on) .banner.warn p { color: #232b1f; }
+.pt:not(.pres-on) .scrollhint, .pt:not(.pres-on) .fine { color: #b9c3ac; }
+.pt:not(.pres-on) .card .fine { color: #62645a; }
+.pt:not(.pres-on) .banner { display: block; }
+
+/* presentation: keep the voiceover caption in its own band so it never covers slide content */
+body.pres-on.caps-on .slide { bottom: 92px; }
+body.pres-on .cap-bar { bottom: 84px; }
+
+/* contrast fixes found by the colour audit */
+.pt:not(.pres-on) .stp { color: #d6ddca; }
+.pt:not(.pres-on) .stp i { background: #55654e; color: #fff; }
+.pt:not(.pres-on) .login-box h1, .pt:not(.pres-on) .login-box h2, .pt:not(.pres-on) .login-box h3 { color: #232b1f; }
+.pt:not(.pres-on) .login-box p { color: #4d5046; }
+.pt:not(.pres-on) .login-box p.fine, .pt:not(.pres-on) .login-box .hint { color: #62645a; }
+.pt:not(.pres-on) .login-box a, .pt:not(.pres-on) .login-box .link { color: #475d40; text-decoration: underline; }
+.pt:not(.pres-on) .login-box .banner, .pt:not(.pres-on) .login-box .banner p, .pt:not(.pres-on) .login-box .banner b { color: #f6f2e9; }
+.pt:not(.pres-on) .login-box .banner b { color: #d8b98a; }
+.pt:not(.pres-on) .login-box .banner a { color: #d8b98a; }
+.pt:not(.pres-on) .stp[disabled] { opacity: 1; color: #c4cdb8; }
+.pt:not(.pres-on) .stp[disabled] i { background: #4a5944; color: #fff; }
+.pt:not(.pres-on) .stp i { background: #4a5944; color: #fff; }
+
+/* ---- welcome slide: boarding-pass style card on the left, slowly revolving pod on the right ---- */
+.slide.cover::before { display: none; }
+.slide.cover::after { background: radial-gradient(60% 70% at 72% 50%, #33402e66, transparent 70%); }
+.slide.cover .sl-in { max-width: 1400px; padding-top: clamp(24px, 5vh, 64px); padding-bottom: 24px; min-height: 100%; display: flex; align-items: center; }
+.cover-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; width: 100%; }
+.wpass { position: relative; background: #f6f2e9; color: #232b1f; border-radius: 6px; padding: clamp(28px, 3.4vw, 48px); box-shadow: 0 40px 80px -40px rgba(0,0,0,.7); }
+.wpass::before, .wpass::after { content: ""; position: absolute; top: 46%; width: 26px; height: 26px; border-radius: 50%; background: #11160f; transform: translateY(-50%); }
+.wpass::before { left: -13px; } .wpass::after { right: -13px; }
+.wpass .eyebrow, .wpass .tag { color: #7a5a35 !important; font: 700 12px var(--dh, "Plus Jakarta Sans", sans-serif) !important; letter-spacing: .16em; }
+.wpass-mark { font: 800 clamp(56px, 8.4vw, 132px)/.92 var(--dh, "Plus Jakarta Sans", sans-serif); letter-spacing: -.045em; color: #232b1f; margin: .12em 0 .08em; }
+.wpass-tag { font: 800 clamp(22px, 2.6vw, 38px)/1.1 var(--dh, "Plus Jakarta Sans", sans-serif); letter-spacing: -.025em; color: #987347; margin: 0; }
+.wpass-cut { margin: clamp(18px, 2.4vw, 30px) calc(clamp(28px, 3.4vw, 48px) * -1); border-top: 2px dashed #c9c2b0; }
+.wpass-note { font-size: clamp(16px, 1.6vw, 21px); line-height: 1.5; color: #4d5046; margin: 0 0 16px; }
+.wpass-note b { color: #232b1f; }
+.wpass .cover-chips { margin-top: 4px; gap: 8px; }
+.wpass .cover-chips span { border: 1px solid #c9c2b0; background: transparent; color: #232b1f; font: 600 clamp(12px, 1.2vw, 15px) var(--dh, "Plus Jakarta Sans", sans-serif); padding: 8px 14px; border-radius: 2px; backdrop-filter: none; }
+.wpass .cue { margin-top: 22px; color: #62645a; animation: none; }
+.wpass .cue .cue-s { color: #62645a; }
+.wpass .cue .cue-s b { color: #7a5a35; }
+.wpass kbd { color: #232b1f; border-color: #c9c2b0; }
+.cover-3d { position: relative; width: 100%; aspect-ratio: 1 / 1; max-height: 74vh; justify-self: center; }
+.cover-3d img, .cover-3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.cover-3d canvas { opacity: 0; transition: opacity .6s; }
+.cover-3d.live canvas { opacity: 1; }
+.cover-3d.live img { opacity: 0; transition: opacity .6s .2s; }
+@media (max-width: 900px) { .cover-grid { grid-template-columns: 1fr; } .cover-3d { order: -1; aspect-ratio: 16 / 10; max-height: 34vh; } }
+
+.wpass { display: block; overflow: visible; grid-template-columns: none; margin: 0; }
+.slide .wpass .eyebrow { font-size: 12px !important; line-height: 1.2; margin-bottom: 0; }
+/* ---- captions: own band under the slide, only while captions are on ---- */
+body.pres-on.caps-on .slide { bottom: 76px; }
+body.pres-on .cap-bar { bottom: 82px; font-size: clamp(13px, 1.3vw, 16px); padding: 8px 16px; max-width: min(960px, 94vw); }
+
+/* ---- contrast and gap fixes in the slides ---- */
+.pres-on .slide:not(.th-paper) .callout a, .pres-on .slide:not(.th-paper) a { color: #f0d9a6; }
+.pres-on .slide .bar-v, .pres-on .slide .seg-v, .pres-on .slide [class*="bar"] b { text-shadow: 0 1px 0 rgba(0,0,0,.25); }
+.pres-on .th-paper .chart text, .pres-on .th-paper .tick, .pres-on .th-paper .axis text { fill: #5b5e54; color: #5b5e54; }
+.pres-on .slide .duo.tight { align-items: start; }
+.pres-on .mo, .pres-on small.mo { color: #5b5e54; } .pres-on .th-night .mo { color: #b9bcae; }
+.slide .wpass .wpass-tag { color: #8a6232; }
+.slide .wpass .wpass-note { color: #4d5046; opacity: 1; }
+.slide .wpass .wpass-note b { color: #232b1f; }
+.slide .wpass .wpass-mark { color: #232b1f; }

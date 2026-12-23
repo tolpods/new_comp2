@@ -1,0 +1,78 @@
+/* Tolpods design tokens: the only place colour, type, spacing, radius and motion values are defined.
+   Palette is the existing brand palette; neutrals on the dark ground are tinted toward its green hue. */
+:root {
+  /* colour: OKLCH, three hue families. Greens and tinted greys share hue 135, warm cream and paper share hue 85, the one accent (gold, its hover and its dark twin on cream) shares hue 78. */
+  --c-ground: oklch(0.277 0.024 135);                      /* page */
+  --c-raise: oklch(0.315 0.028 135);                       /* a surface slightly above the page */
+  --c-sunk: oklch(0.249 0.022 135);                        /* a surface slightly below the page */
+  --c-text: oklch(0.962 0.013 85);                        /* cream */
+  --c-text-2: oklch(0.847 0.027 135);                      /* secondary text, 9:1 on ground */
+  --c-text-3: oklch(0.733 0.034 135);                      /* tertiary / captions, 6:1 on ground */
+  --c-line: oklch(0.962 0.013 85 / .12);       /* 1px hairlines */
+  --c-line-strong: oklch(0.962 0.013 85 / .28);
+  --c-accent: oklch(0.801 0.072 78);                      /* the one accent: primary actions and one highlighted word */
+  --c-accent-hover: oklch(0.854 0.064 78);
+  --c-accent-ink: oklch(0.277 0.024 135);                  /* text on the accent */
+  --c-paper: oklch(0.962 0.013 85);                       /* light card */
+  --c-paper-ink: oklch(0.277 0.024 135);
+  --c-paper-ink-2: oklch(0.455 0.029 135);
+  --c-paper-line: oklch(0.277 0.024 135 / .28);
+  --c-stage: oklch(0.909 0.025 135);                       /* the pod render's own background */
+  --c-error-on-dark: oklch(0.797 0.091 36);
+  --c-error-on-paper: oklch(0.464 0.118 32);
+  --c-ok-on-paper: oklch(0.452 0.053 135);
+
+  --c-hair: oklch(0.375 0.030 135);                        /* solid hairlines used by the departure-board layout */
+  --c-soft-text: oklch(0.803 0.034 135);                   /* secondary text on dark */
+  --c-card: oklch(0.249 0.022 135);                        /* boxed card */
+  --c-hover: oklch(0.321 0.031 135);                       /* row hover */
+  --c-faint-text: oklch(0.661 0.036 135);                  /* footer */
+  --c-glass: oklch(0.277 0.024 135 / .86);          /* sticky header over the page */
+  --c-glow: oklch(0.801 0.072 78 / .18);        /* halo on the last booking step */
+  --c-shade: oklch(0 0 0 / .6);              /* seam on the flip-board tiles */
+  --c-hl: oklch(0.801 0.072 78 / .16);          /* highlight behind a draft marker */
+  --c-board: oklch(0.189 0.013 135);                       /* flip-board tile */
+  --c-cream: oklch(0.926 0.014 85); --c-cream-ink: oklch(0.277 0.024 135); --c-cream-muted: oklch(0.480 0.017 85); --c-cream-rule: oklch(0.834 0.026 85); --c-cream-accent: oklch(0.492 0.067 78);
+  --wrap-max: 1200px;                       /* the one container width */
+  --pad: var(--s-5);                        /* the one side margin every section shares: 24 on phones */
+
+  /* type */
+  --f-head: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+  --f-body: "DM Sans", system-ui, sans-serif;
+  --t-sm: .875rem;                          /* 14 */
+  --t-base: 1.0625rem;                      /* 17 */
+  --t-md: 1.375rem;                         /* 22 */
+  --t-lg: clamp(1.625rem, 2.2vw, 2rem);     /* 26-32 */
+  --t-xl: clamp(2rem, 3.6vw, 3rem);         /* 32-48 */
+  --t-2xl: clamp(2.75rem, 5.4vw, 4rem);     /* 44-64 */
+  --lh-body: 1.6; --lh-head: 1.08;
+
+  /* spacing: 4 8 12 16 24 32 48 64 96 128 */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 128px;
+  --section: clamp(72px, 9vw, 128px);
+
+  /* layout */
+  --wrap: 1200px;
+  --gutter: clamp(24px, 5vw, 64px);
+  --edge: max(var(--gutter), calc((100% - var(--wrap)) / 2));   /* the one left/right edge every section shares */
+  --col-gap: 24px;
+
+  /* type scale for the home and long-form pages (rem) */
+  --fs-1: .75rem; --fs-2: .875rem; --fs-3: 1rem; --fs-4: 1.0625rem; --fs-5: 1.25rem; --fs-6: 1.5rem;
+  --fs-7: clamp(1.75rem, 3vw, 2.5rem);      /* section headings */
+  --fs-8: clamp(2rem, 4.4vw, 4rem);         /* the five rooms */
+  --fs-flap: 3rem;                          /* flip-board letters */
+  --fs-9: clamp(2.25rem, 6vw, 5rem);        /* the one big statement */
+  --section-y: clamp(var(--s-7), 5vw, var(--s-9));   /* same vertical padding for every section: 48 to 96 */
+
+  /* shape */
+  --r: 4px; --r-1: 4px; --r-2: 4px;           /* one base radius */
+  --shadow-1: 0 1px 2px rgba(12, 16, 10, .28), 0 12px 32px rgba(12, 16, 10, .32);          /* on the dark page, tinted to it */
+  --shadow-paper: 0 1px 2px rgba(35, 43, 31, .14), 0 16px 40px rgba(35, 43, 31, .22);      /* under the light ticket */
+
+  /* motion */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --d-in: 320ms; --d-out: 256ms; --d-fast: 160ms;   /* leaving is about 20% shorter than entering */
+}
+@media (min-width: 760px) { :root { --pad: max(var(--s-7), calc((100vw - var(--wrap-max)) / 2)); } }
