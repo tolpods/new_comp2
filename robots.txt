@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tolpods.com/sitemap.xml
